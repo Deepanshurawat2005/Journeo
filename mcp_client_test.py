@@ -15,6 +15,9 @@ TAVILY_API_KEY = os.getenv("TAVILY_API_KEY")
 if not TAVILY_API_KEY:
     raise ValueError("TAVILY_API_KEY is missing from .env")
 
+"""this is mcp client in which we can store multiple mcp servers. 
+That server can have multiple tools and we can call those tools from the backend."""
+
 client = MultiServerMCPClient(
     {
         "tavily": {
